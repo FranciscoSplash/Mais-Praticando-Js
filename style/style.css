@@ -1,0 +1,73 @@
+
+body {
+    background-color: #F4F6F8;
+    max-width: 1000px;
+    margin: 0 auto; /* essa margem centraliza os elementos*/
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: #333333;
+}
+
+.filtros {
+    display: flex;
+    gap: 20px;
+}
+
+input, select {
+    padding: 12px;
+    border: 1px solid #CCCCCC;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+input {
+    flex: 1;
+    min-width: 250px;
+}
+.card{
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 2px 8px rgb(0,0,0,0.8);
+    transition: 0.2s;
+
+}
+.card:hover{
+    transform: translateY(-4px);
+}
+.lista-produtos{
+    display: grid;
+
+    /*define quantas colunas vai ter */
+    /*repeat -> repete o padrao de colunas*/
+    /*auto-fit-> cria o maximo de colunas que couberem ao espaço*/
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    margin-top: 40px;
+    gap: 20px;
+}
+
+.card h2{
+    font-size: 18px;
+    color: #222222;
+}
+.card p{
+    color: #666666;
+}
+.preco{
+    font-weight: bold;
+    color: #0a7a2e;
+    font-size: 18px;
+}
+.messegem{
+    /*controla em quais colunas o elemento vai ficar */
+    /*comeca na primeira linha da coluna*/
+    
+    grid-column: 1/ -1;
+    text-align: center;
+    color: #888888;
+    font-size: 18px;
+
+}
